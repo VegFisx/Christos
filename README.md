@@ -80,5 +80,4 @@ See `PUBLIC_REPRO.md` for the complete list.
 
 Provenance, upstream licenses and known limitations are in `DATA_CARD.md`.
 Code is MIT (see `LICENSE`); upstream data carry their own licenses. Citation
-metadata is in `CITATION.cff` (version 1.1.1; DOI `10.5281/zenodo.24564325` until the
-v1.1.1 archive is minted).
+metadata is in `CITATION.cff` (version 1.1.1; DOI `10.5281/zenodo.24647020`).

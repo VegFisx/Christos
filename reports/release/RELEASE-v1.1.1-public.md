@@ -62,4 +62,4 @@ python -I tools\score_holdout_presence.py reports\holdout_paozhi_20261127.json `
 
 ## 六、引用
 
-见 `CITATION.cff`（1.1.1，2026-11-29）。本版 DOI：`DOI_PLACEHOLDER`；所有版本：`10.5281/zenodo.23499423`。GitHub Release：https://github.com/VegFisx/Christos/releases/tag/v1.1.1。
+见 `CITATION.cff`（1.1.1，2026-11-29）。本版 DOI：`10.5281/zenodo.24647020`；所有版本：`10.5281/zenodo.23499423`。GitHub Release：https://github.com/VegFisx/Christos/releases/tag/v1.1.1。
