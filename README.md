@@ -35,8 +35,6 @@ pip install -r requirements.txt
 |---|---|---|
 | Forward, USPTO-50k 50,016 | `$env:CHEMCREACT_BENCH_OUT='out'; python -I tools\paper_bench_50k_forward.py 100000 4` | 92.01% (stereo off 82.77%, baseline 55.53%) |
 | Official test split | `$env:CHEMCREACT_BENCH_OUT='out'; python -I tools\paper_bench_official_test.py 2` | 91.71% any-position; top-1 43.28% is diagnostic only |
-| Reverse coverage, 5,002 | `$env:CHEMCREACT_BENCH_OUT='out'; python -I tools\paper_bench_50k_coverage.py 4 data/benchmark/lib_uspto50k_excl_v2.jsonl 10` | 94.74% |
-| Reverse coverage, 50,016 | `$env:CHEMCREACT_BENCH_OUT='out'; python -I tools\paper_bench_50k_coverage.py 4 data/benchmark/lib_uspto50k_excl.jsonl 1` | 79.81% |
 | Paozhi holdout, 31 cases | `$env:CHEMCREACT_TCM_DB='data\tcm_holdout.db'; python -I tools\run_holdout_paozhi.py --mode evidence --rounds 1` | 20/21 skeleton-level with the reference supplement |
 | Rule/mapping safety | `python -I tools\audit_mapped_safety.py` | ERROR 0 |
 
@@ -55,8 +53,6 @@ criterion at this stage.
 
 ### What is not reproducible from this repository alone
 
-- **Multi-step planning** (47.67%/72.33%): needs ORD-derived purchasable-block
-  indices and a COCONUT index that are not shipped because of size.
 - **Formula coverage** (85.64%/44.29%): needs `formula_db.json`, not shipped.
 - **Full TCM database** (31,646 compounds): only a 17-herb demo subset and a
   56-compound holdout subset are shipped.
@@ -70,7 +66,7 @@ See `PUBLIC_REPRO.md` for the complete list.
 |---|---|
 | `core/`, `rules/`, `conditions/`, `sources/` | Engine, 117-rule library, condition layer, input resolution |
 | `tools/` | Benchmark, audit and reproduction scripts |
-| `data/benchmark/` | USPTO-50k targets, official test split, reverse template libraries |
+| `data/benchmark/` | USPTO-50k targets, official test split, template libraries |
 | `data/tcm_subset.db` | 17-herb demo subset (2,899 compounds) |
 | `data/tcm_holdout.db` | 56-compound holdout-only subset (31 cases) |
 | `reports/` | Derived artifacts, template pools, benchmark results, data card |
